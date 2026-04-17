@@ -1,1 +1,350 @@
-<!DOCTYPE html><html lang="ko"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><meta content="#EBF0FF" name="theme-color"/><meta content="#EBF0FF" name="msapplication-navbutton-color"/><meta content="#EBF0FF" name="apple-mobile-web-app-status-bar-style"/><meta content="yes" name="apple-mobile-web-app-capable"/><meta name="apple-mobile-web-app-title" content="T3Q"/><meta name="application-name" content="T3Q"/><meta name="msapplication-TileColor" content="#ffc100"/><meta name="theme-color" content="#ffffff"/><link rel="icon" href="/static/favicon/favicon.ico" type="image/x-icon" sizes="any"/><link rel="apple-touch-icon" sizes="180x180" href="/static/favicon/apple-touch-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="/static/favicon/favicon-32x32.png"/><link rel="icon" type="image/png" sizes="16x16" href="/static/favicon/favicon-16x16.png"/><link rel="mask-icon" href="/static/favicon/safari-pinned-tab.svg" color="#0076d8"/><link rel="icon" id="favicon-theme" href="/favicon.ico" type="image/x-icon"/><link rel="manifest" href="/site.webmanifest"/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-5cd94c89d3acac5f.js"></script><script src="/_next/static/chunks/webpack-fe36e85f62ac9d07.js" defer=""></script><script src="/_next/static/chunks/framework-e4a67534aaf451e8.js" defer=""></script><script src="/_next/static/chunks/main-985d064b6203bbff.js" defer=""></script><script src="/_next/static/chunks/pages/_app-857555e9f3531b2c.js" defer=""></script><script src="/_next/static/chunks/813-05e7b962757a4826.js" defer=""></script><script src="/_next/static/chunks/pages/index-da9efb762f32f018.js" defer=""></script><script src="/_next/static/nOfRvUC_E48_8SOonbcc7/_buildManifest.js" defer=""></script><script src="/_next/static/nOfRvUC_E48_8SOonbcc7/_ssgManifest.js" defer=""></script><script src="/_next/static/nOfRvUC_E48_8SOonbcc7/_middlewareManifest.js" defer=""></script></head><body><div id="__next" data-reactroot=""><style data-emotion="css-global igab16">@font-face{font-family:'Noto Sans KR';font-style:normal;font-weight:100;src:url('/font/NotoSansKR-Thin.woff2') format('woff2'),url('/font/NotoSansKR-Thin.woff') format('woff'),url('/font/NotoSansKR-Thin.otf') format('opentype');}@font-face{font-family:'Noto Sans KR';font-style:normal;font-weight:400;src:url('/font/NotoSansKR-Regular.woff2') format('woff2'),url('/font/NotoSansKR-Regular.woff') format('woff'),url('/font/NotoSansKR-Regular.otf') format('opentype');}@font-face{font-family:'Noto Sans KR';font-style:normal;font-weight:700;src:url('/font/NotoSansKR-Bold.woff2') format('woff2'),url('/font/NotoSansKR-Bold.woff') format('woff'),url('/font/NotoSansKR-Bold.otf') format('opentype');}@font-face{font-family:'Noto Sans KR';font-style:normal;font-weight:900;src:url('/font/NotoSansKR-Black.woff2') format('woff2'),url('/font/NotoSansKR-Black.woff') format('woff'),url('/font/NotoSansKR-Black.otf') format('opentype');}html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td,article,aside,canvas,details,embed,figure,figcaption,footer,header,hgroup,menu,nav,output,ruby,section,summary,time,mark,audio,video{box-sizing:border-box;margin:0;padding:0;border:0;font:inherit;vertical-align:baseline;}article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section{display:block;}html{overflow-y:scroll;font-size:10px;}body{margin:0;font-family:'Noto Sans KR','Open Sans',Roboto,'Bakbak One',sans-serif;background:#EBF0FF;color:rgba(0, 0, 0, 1);}body,body *,body *::before,body *::afoter{-webkit-transition:all 0.2s ease;transition:all 0.2s ease;}a{color:#666666;-webkit-text-decoration:none;text-decoration:none;}button{cursor:pointer;border:none;padding:0;background-color:inherit;}abbr[title]{cursor:help;-webkit-text-decoration:none;text-decoration:none;}ol,ul{list-style:none;}li{list-style:none;}blockquote,q{quotes:none;}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none;}table{border-collapse:collapse;border-spacing:0;}</style></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/","query":{},"buildId":"nOfRvUC_E48_8SOonbcc7","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[]}</script></body></html>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>T3Q | 티쓰리큐 - 인공지능·빅데이터 통합 플랫폼</title>
+<meta name="description" content="티쓰리큐는 인공지능·빅데이터 통합 플랫폼 기반으로 쉬운 AI, 편리한 AI를 추구하는 전문 기술 회사입니다." />
+<meta name="theme-color" content="#EBF0FF" />
+<link rel="icon" href="/favicon.ico" type="image/x-icon" />
+<link rel="manifest" href="/site.webmanifest" />
+<style>
+  @font-face{font-family:'Noto Sans KR';font-style:normal;font-weight:400;src:url('/font/NotoSansKR-Regular.woff2') format('woff2'),url('/font/NotoSansKR-Regular.woff') format('woff');font-display:swap;}
+  @font-face{font-family:'Noto Sans KR';font-style:normal;font-weight:700;src:url('/font/NotoSansKR-Bold.woff2') format('woff2'),url('/font/NotoSansKR-Bold.woff') format('woff');font-display:swap;}
+  @font-face{font-family:'Noto Sans KR';font-style:normal;font-weight:900;src:url('/font/NotoSansKR-Black.woff2') format('woff2'),url('/font/NotoSansKR-Black.woff') format('woff');font-display:swap;}
+
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{font-size:10px;scroll-behavior:smooth;}
+  body{font-family:'Noto Sans KR','Open Sans',Roboto,sans-serif;background:#EBF0FF;color:#1a1a1a;line-height:1.5;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+  ul,ol,li{list-style:none;}
+  img{max-width:100%;display:block;}
+  button{cursor:pointer;border:none;background:none;font:inherit;color:inherit;}
+
+  /* Header */
+  .header{position:fixed;top:0;left:0;width:100%;height:72px;background:rgba(235,240,255,.92);backdrop-filter:saturate(180%) blur(12px);z-index:1000;border-bottom:1px solid rgba(0,0,0,.04);}
+  .header-inner{max-width:1280px;height:100%;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;}
+  .logo{display:flex;align-items:center;}
+  .logo img{height:32px;width:auto;}
+  .nav{display:flex;align-items:center;gap:36px;}
+  .nav a{font-size:1.5rem;font-weight:500;color:#333;transition:color .2s;}
+  .nav a:hover{color:#0076d8;}
+  .lang-switch{display:flex;gap:6px;font-size:1.3rem;color:#888;}
+  .lang-switch a{padding:4px 6px;}
+  .lang-switch a.active{color:#0076d8;font-weight:700;}
+  .menu-toggle{display:none;width:28px;height:28px;position:relative;}
+  .menu-toggle span{position:absolute;left:0;width:100%;height:2px;background:#333;transition:.2s;}
+  .menu-toggle span:nth-child(1){top:6px;}
+  .menu-toggle span:nth-child(2){top:13px;}
+  .menu-toggle span:nth-child(3){top:20px;}
+
+  /* Sections */
+  section{padding:120px 32px;}
+  .container{max-width:1280px;margin:0 auto;}
+  .section-title{text-align:center;margin-bottom:48px;}
+  .section-title .label{font-size:1.6rem;color:#0076d8;font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin-bottom:12px;}
+  .section-title h2{font-size:4.2rem;font-weight:900;color:#111;line-height:1.3;}
+  .section-title h2 em{font-style:normal;color:#0076d8;}
+  .section-title p{margin-top:24px;font-size:1.7rem;color:#555;line-height:1.8;white-space:pre-line;}
+
+  /* Hero */
+  .hero{min-height:100vh;padding:120px 32px 80px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#EBF0FF 0%,#DCE5FF 100%);position:relative;overflow:hidden;}
+  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 20% 20%,rgba(255,193,0,.12),transparent 50%),radial-gradient(ellipse at 80% 70%,rgba(0,118,216,.15),transparent 55%);}
+  .hero-inner{position:relative;text-align:center;max-width:1000px;}
+  .hero-badge{display:inline-block;padding:8px 18px;border-radius:999px;background:rgba(0,118,216,.1);color:#0076d8;font-size:1.3rem;font-weight:700;letter-spacing:.1em;margin-bottom:28px;}
+  .hero h1{font-size:5.6rem;font-weight:700;line-height:1.35;color:#111;white-space:pre-line;margin-bottom:32px;}
+  .hero h1 strong{font-weight:900;display:block;background:linear-gradient(90deg,#0076d8 0%,#4aa8ff 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:12px;}
+  .hero p{font-size:1.7rem;color:#444;line-height:2;white-space:pre-line;max-width:880px;margin:0 auto 40px;}
+  .hero-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 32px;border-radius:999px;font-size:1.5rem;font-weight:700;transition:transform .2s,box-shadow .2s;}
+  .btn-primary{background:#0076d8;color:#fff;box-shadow:0 8px 24px rgba(0,118,216,.3);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,118,216,.4);}
+  .btn-ghost{background:#fff;color:#0076d8;border:1px solid rgba(0,118,216,.2);}
+  .btn-ghost:hover{background:#f4f8ff;}
+
+  /* Service */
+  .service{background:#fff;}
+  .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+  .service-card{background:#F6F8FE;border-radius:24px;padding:40px 32px;transition:transform .3s,box-shadow .3s;position:relative;overflow:hidden;}
+  .service-card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(0,118,216,.12);}
+  .service-icon{width:88px;height:88px;border-radius:20px;background:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:24px;box-shadow:0 8px 20px rgba(0,118,216,.08);}
+  .service-icon img{width:64px;height:64px;object-fit:contain;}
+  .service-card h3{font-size:2.2rem;font-weight:900;margin-bottom:12px;color:#111;}
+  .service-card p{font-size:1.5rem;color:#555;line-height:1.8;white-space:pre-line;}
+
+  /* Story */
+  .story{background:linear-gradient(180deg,#EBF0FF 0%,#fff 100%);}
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;}
+  .story-text h2{font-size:4rem;font-weight:900;margin-bottom:24px;line-height:1.3;}
+  .story-text h2 em{font-style:normal;color:#0076d8;}
+  .story-text p{font-size:1.6rem;color:#444;line-height:1.9;white-space:pre-line;margin-bottom:32px;}
+  .story-stats{display:flex;gap:16px;margin-bottom:32px;flex-wrap:wrap;}
+  .stat{background:#fff;border-radius:999px;padding:14px 24px;box-shadow:0 4px 16px rgba(0,118,216,.08);font-size:1.4rem;font-weight:700;color:#0076d8;}
+  .stat::before{content:"●";margin-right:8px;color:#ffc100;}
+  .story-visual{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+  .story-visual-item{background:#fff;border-radius:20px;aspect-ratio:1;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 32px rgba(0,118,216,.1);overflow:hidden;}
+  .story-visual-item img{width:100%;height:100%;object-fit:cover;}
+
+  /* Clients & Partners */
+  .clients{background:#fff;}
+  .logo-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;}
+  .logo-grid .logo-item{background:#fff;border:1px solid #EBF0FF;border-radius:12px;aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:12px;transition:border-color .2s,transform .2s;}
+  .logo-grid .logo-item:hover{border-color:#0076d8;transform:translateY(-2px);}
+  .logo-grid .logo-item img{max-width:100%;max-height:100%;object-fit:contain;filter:grayscale(.2);}
+  .partners{background:#F6F8FE;}
+  .partners .logo-grid{grid-template-columns:repeat(6,1fr);}
+
+  /* Footer */
+  .footer{background:#1a1f33;color:#c9d0e0;padding:60px 32px 40px;}
+  .footer-inner{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr 2fr;gap:48px;align-items:start;}
+  .footer-logo img{height:28px;filter:brightness(0) invert(1);opacity:.9;}
+  .footer-info{font-size:1.3rem;line-height:1.9;color:#9aa3bc;}
+  .footer-info .addr{margin-bottom:12px;}
+  .footer-info strong{color:#fff;font-weight:700;margin-right:8px;}
+  .footer-bottom{max-width:1280px;margin:32px auto 0;padding-top:24px;border-top:1px solid #2a3049;font-size:1.2rem;color:#6d7593;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+
+  @media (max-width:1024px){
+    .service-grid{grid-template-columns:repeat(2,1fr);}
+    .logo-grid{grid-template-columns:repeat(5,1fr);}
+    .partners .logo-grid{grid-template-columns:repeat(5,1fr);}
+    .story-grid{grid-template-columns:1fr;gap:48px;}
+    .footer-inner{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    html{font-size:9px;}
+    section{padding:80px 20px;}
+    .header-inner{padding:0 20px;}
+    .nav{display:none;position:fixed;top:72px;left:0;right:0;background:#fff;flex-direction:column;padding:24px 20px;gap:20px;border-top:1px solid #eee;}
+    .nav.open{display:flex;}
+    .menu-toggle{display:block;}
+    .hero h1{font-size:4.2rem;}
+    .hero p{font-size:1.5rem;}
+    .section-title h2{font-size:3.2rem;}
+    .service-grid{grid-template-columns:1fr;}
+    .logo-grid{grid-template-columns:repeat(3,1fr);}
+    .partners .logo-grid{grid-template-columns:repeat(3,1fr);}
+    .footer-bottom{flex-direction:column;}
+  }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <a href="/" class="logo" aria-label="T3Q">
+      <img src="/static/logo/t3q-dark.svg" alt="T3Q" />
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#t3q-ai">T3Q.ai</a>
+      <a href="#t3q-search">T3Q.search</a>
+      <a href="#ai-engine">AI 엔진</a>
+      <a href="#ai-hunmin">AI 훈민정음</a>
+      <a href="#dr-answer">닥터앤서</a>
+      <a href="#about">회사소개</a>
+      <span class="lang-switch">
+        <a href="/" class="active">KO</a>
+        <span>|</span>
+        <a href="/en/">EN</a>
+      </span>
+    </nav>
+    <button class="menu-toggle" aria-label="menu" onclick="document.getElementById('nav').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <span class="hero-badge">PLAYVERSE</span>
+    <h1>
+      <strong>티쓰리큐가 꿈꾸는 Playverse!</strong>
+      누구나, 어디서나, 무엇이나<br>
+      가능한 세상을 열어갑니다
+    </h1>
+    <p>티쓰리큐 주식회사는 대용량의 데이터 처리 및 실시간 지능형 분석 기술 적용을 위한
+‘인공지능·빅데이터 통합 플랫폼’을 기반으로 데이터만 있다면 다양한 AI 서비스를
+쉽게 구현하도록 ‘쉬운 AI’와 ‘편리한 AI’를 추구하고 있습니다.
+이와 함께 ‘닥터앤서2.0’과 AI의 교과서가 될 ‘AI 훈민정음’, T3Q.search 등이 융합되어
+즐기면서 배우고 스스로 가치를 창출하는 AI 생태계를 만들고 있습니다.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#service">서비스 둘러보기</a>
+      <a class="btn btn-ghost" href="#about">회사소개</a>
+    </div>
+  </div>
+</section>
+
+<section class="service" id="service">
+  <div class="container">
+    <div class="section-title">
+      <span class="label">SERVICE</span>
+      <h2>티쓰리큐 <em>서비스</em></h2>
+    </div>
+    <div class="service-grid">
+      <article class="service-card" id="t3q-ai">
+        <div class="service-icon"><img src="/static/home/service/ai-platform.png" alt=""></div>
+        <h3>인공지능 플랫폼</h3>
+        <p>정확성을 높이기 위해 다양한 분석엔진과 알고리즘을
+제공하며 화면 기반으로 전처리부터 학습의 모든 과정을
+수행할 수 있습니다.</p>
+      </article>
+      <article class="service-card">
+        <div class="service-icon"><img src="/static/home/service/bidata-platform.png" alt=""></div>
+        <h3>빅데이터 플랫폼</h3>
+        <p>대용량의 데이터에 대하여 실시간 수집, 저장, 분석,
+시각화 등의 기능과 분산 클러스터 방식으로 확장성,
+안정성을 보장합니다.</p>
+      </article>
+      <article class="service-card">
+        <div class="service-icon"><img src="/static/home/service/edge-intelligence.png" alt=""></div>
+        <h3>Edge 인공지능</h3>
+        <p>중앙 시스템 방식이 아닌 현장에서 직접 데이터를
+분석하고 AI 기능을 수행하여 데이터 보호와 가용성을
+확보합니다.</p>
+      </article>
+      <article class="service-card" id="ai-hunmin">
+        <div class="service-icon"><img src="/static/home/service/ai-hunmin.png" alt=""></div>
+        <h3>AI훈민정음</h3>
+        <p>T3Q.ai 플랫폼에 28가지 우수사례를 탑재하여
+쉬운 AI 배우기, 쉬운 AI 서비스 발굴, 쉬운 AI 개발이
+가능합니다.</p>
+      </article>
+      <article class="service-card" id="t3q-search">
+        <div class="service-icon"><img src="/static/home/service/intelligence-smart-searching.png" alt=""></div>
+        <h3>인공지능 지식검색 엔진</h3>
+        <p>다양한 정형 · 비정형 데이터들에 대한 빅데이터
+메타화를 통해 모든 데이터에 대한 멀티키워드나
+유사도 기반 검색이 가능합니다.</p>
+      </article>
+      <article class="service-card" id="dr-answer">
+        <div class="service-icon"><img src="/static/home/service/dr-answer.png" alt=""></div>
+        <h3>닥터앤서 의료 플랫폼</h3>
+        <p>과기정통부, 대국민 정밀의료서비스 개발사업으로
+12개 질환, 24개 의료SW를 T3Q.ai 플랫폼 기반으로
+개발하고 있습니다.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="about">
+  <div class="container">
+    <div class="story-grid">
+      <div class="story-text">
+        <span class="label" style="color:#0076d8;font-weight:700;letter-spacing:.15em;font-size:1.4rem;">STORY</span>
+        <h2>티쓰리큐 <em>스토리</em></h2>
+        <p>티쓰리큐㈜는 SW개발 ‘시간(Time)은 3분의 1로 줄이고, 품질(Quality)은 3배로 높이자’는 가치 아래
+2007년 창업하여 오픈소스, 아키텍처, 빅데이터, 인공지능, 딥러닝 등 다양한 기술력을 확보하고 있으며
+대기업, 공공기관, 국방 등에 플랫폼과 기술을 공급하고 있는 전문가 그룹입니다.</p>
+        <div class="story-stats">
+          <span class="stat">고급/전문 기술 인력 구성</span>
+          <span class="stat">2007년 비즈니스 시작</span>
+        </div>
+        <a class="btn btn-primary" href="/about/">회사소개 바로가기 →</a>
+      </div>
+      <div class="story-visual">
+        <div class="story-visual-item"><img src="/static/home/story/image-1-1.png" alt=""></div>
+        <div class="story-visual-item"><img src="/static/home/story/image-1-2.png" alt=""></div>
+        <div class="story-visual-item"><img src="/static/home/story/image-1-3.png" alt=""></div>
+        <div class="story-visual-item"><img src="/static/home/story/image-1-4.png" alt=""></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="clients" id="clients">
+  <div class="container">
+    <div class="section-title">
+      <span class="label">CLIENTS</span>
+      <h2>티쓰리큐 <em>고객사</em></h2>
+    </div>
+    <ul class="logo-grid">
+      <li class="logo-item"><img src="/static/home/clients/logo_01.png" alt="client 01"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_02.png" alt="client 02"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_03.png" alt="client 03"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_04.png" alt="client 04"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_05.png" alt="client 05"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_06.png" alt="client 06"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_07.png" alt="client 07"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_08.png" alt="client 08"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_09.png" alt="client 09"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_10.png" alt="client 10"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_11.png" alt="client 11"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_12.png" alt="client 12"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_13.png" alt="client 13"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_14.png" alt="client 14"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_15.png" alt="client 15"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_16.png" alt="client 16"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_17.png" alt="client 17"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_18.png" alt="client 18"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_19.png" alt="client 19"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_20.png" alt="client 20"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_21.png" alt="client 21"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_22.png" alt="client 22"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_23.png" alt="client 23"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_24.png" alt="client 24"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_25.png" alt="client 25"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_26.png" alt="client 26"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_27.png" alt="client 27"></li>
+      <li class="logo-item"><img src="/static/home/clients/logo_28.png" alt="client 28"></li>
+    </ul>
+  </div>
+</section>
+
+<section class="partners" id="partners">
+  <div class="container">
+    <div class="section-title">
+      <span class="label">PARTNERS</span>
+      <h2>티쓰리큐 <em>파트너 기관</em></h2>
+    </div>
+    <ul class="logo-grid">
+      <li class="logo-item"><img src="/static/home/partners/logo_01.png" alt="partner 01"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_02.png" alt="partner 02"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_03.png" alt="partner 03"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_04.png" alt="partner 04"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_05.png" alt="partner 05"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_06.png" alt="partner 06"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_07.png" alt="partner 07"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_08.png" alt="partner 08"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_09.png" alt="partner 09"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_10.png" alt="partner 10"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_11.png" alt="partner 11"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_12.png" alt="partner 12"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_13.png" alt="partner 13"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_14.png" alt="partner 14"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_15.png" alt="partner 15"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_16.png" alt="partner 16"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_17.png" alt="partner 17"></li>
+      <li class="logo-item"><img src="/static/home/partners/logo_18.png" alt="partner 18"></li>
+    </ul>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <img src="/static/logo/t3q-light.svg" alt="T3Q">
+    </div>
+    <div class="footer-info">
+      <p class="addr"><strong>[서울 본사]</strong>(08389) 서울특별시 구로구 디지털로30길 28, 603호(구로동, 마리오타워)<br>대표번호: 02-6344-7660 · FAX: 02-6344-7661</p>
+      <p class="addr"><strong>[광주 지사]</strong>(61928) 광주광역시 서구 경열로17번길 12, 광주AI스타트업캠프 3층 301호(농성동)<br>대표번호: 062-366-7660</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© T3Q Co., Ltd. All rights reserved.</span>
+    <span>티쓰리큐㈜ 대표이사 박병훈</span>
+  </div>
+</footer>
+
+<script>
+  // Header shadow on scroll
+  const header = document.querySelector('.header');
+  const onScroll = () => {
+    if (window.scrollY > 4) header.style.boxShadow = '0 2px 12px rgba(0,0,0,.06)';
+    else header.style.boxShadow = 'none';
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+</script>
+
+</body>
+</html>
